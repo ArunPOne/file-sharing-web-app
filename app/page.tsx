@@ -18,13 +18,13 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center text-center p-8">
+    <div className="min-h-screen flex flex-col items-center justify-center text-center">
       <h1 className="text-6xl font-bold ">File Sharing Web App</h1>
-      <p className="text-2xl mb-10 text-white">
+      <p className="text-2xl m-4 text-white">
         A simple cloud-based file sharing system
       </p>
 
-      <div className="flex space-x-4 mt-6">
+      <div className="flex space-x-4 mt-2">
         {!isLoggedIn ? (
           <>
             <Link
